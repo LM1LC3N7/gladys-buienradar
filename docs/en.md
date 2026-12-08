@@ -110,3 +110,5 @@ buienradar.nl with a link to [www.buienradar.nl](https://www.buienradar.nl).
 This free, non-commercial connector shows "Data: Buienradar.nl" in the
 widget, the radar labels and the configuration screen. Keep your own use
 non-commercial too (no paid service built on it).
+
+Buienradar and its logo are trademarks of RTL Nederland. This integration is unofficial and is not affiliated with, endorsed or sponsored by RTL Nederland.

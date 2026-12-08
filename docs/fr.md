@@ -123,3 +123,5 @@ buienradar.nl cité avec un lien vers
 non commercial affiche « Données : Buienradar.nl » dans le widget, les
 légendes du radar et l'écran de configuration. Gardez vous aussi un usage
 non commercial (pas de service payant construit dessus).
+
+Buienradar et son logo sont des marques de RTL Nederland. Cette intégration est non officielle, sans lien avec RTL Nederland ni approuvée par RTL Nederland.

@@ -48,6 +48,7 @@
   `poll_frequency`). `npm test` runs with `--test-timeout=60000`. `countries`
   and `gladys_version >= 5.3.0` came with the countries PR (#3); `keywords`
   waits until Gladys 5.3 is widespread.
+- 2026-12-08 — Logo: permitted; no logo clause found (gebruiksvoorwaarden page unreadable, JS); logo = symbol logo-light of https://www.buienradar.nl/frontend/v2/20261203.2/_next/public/shared-assets/images/icons/logo.svg (site header sprite, wrapped as a standalone SVG); holder 'RTL Nederland' read in the footer.
 
 ## Next patch
 

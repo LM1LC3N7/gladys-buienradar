@@ -57,3 +57,5 @@ the multi-arch image to GHCR and publishes the GitHub Release.
 
 Apache-2.0. The data belongs to Buienradar (© Buienradar / RTL): free for
 non-commercial use with attribution.
+
+Buienradar and its logo are trademarks of RTL Nederland. This integration is unofficial and is not affiliated with, endorsed or sponsored by RTL Nederland.
